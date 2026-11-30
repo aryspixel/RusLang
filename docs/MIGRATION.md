@@ -1,5 +1,9 @@
 # Legacy HTML migration plan
 
+## Migration entry: «Найди пару! «Моё тело»»
+
+November 30, 2026: migrated `naidi_paru_chasti_tela_ali_saya.html` into «Начальный уровень». Objective: connect six body parts to their actions and assemble eight short sentences. The source gives no grade; grades 1–4 are provisional by content. The interface is Russian with preserved Kazakh vocabulary and sentence translations. Learners select a body part and action, then check the pair; sentence words are tapped in order. Evaluation is exact matching. Feedback shows the correct pair or sentence and requires explicit continuation; results and replay are available for each block. Source wording and all six pairs and eight sentences were retained. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
+
 ## Migration entry: «Сложные предложения»
 
 November 30, 2026: migrated `Trenazher_slozhnye_predlozheniya.html` into «ЕНТ». Objective: identify grammatical bases, distinguish coordination, subordination and asyndetic connection, read sentence schemes, and explain punctuation in complex sentences. The source explicitly names grade 11. Russian interface and content; single-choice answers with exact-match scoring and immediate explanatory feedback. Preserved all five levels, 20 questions, answer options, keys, explanations, and eight reference cards. Each level retains its state when switching; checked answers lock until explicit continuation, and each level has a result and replay. No source content was corrected. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
