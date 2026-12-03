@@ -28,6 +28,8 @@ The main learning objective determines placement: text/expressiveness → «Ра
 
 ## Cards and transitions
 
+«Бип учится играть! — Я умею» belongs directly to `primary`. It practices ability statements, actions, and body-part functions through choice, sentence assembly, mime, and matching. The Russian/Kazakh glossary is retained. Recommended grades 1–4 are provisional; controlled topics are `body-parts` and `nouns-verbs`.
+
 «Рифма и рифмовка» belongs to `ent`, following the source's literature/ENT framing and the owner's October 23, 2026 publication request. It covers line/stanza terminology, rhyming sounds, letter schemes, rhyme arrangements and masculine/feminine rhyme. Controlled topic: `literature`; format: `choice`; provisional grades 5–11 by content, with no explicit source grade.
 
 «Стихотворные размеры» belongs to `ent`, following the source's literature/ENT framing and the owner's October 23, 2026 publication request. It covers five syllabic-tonic meters, scansion and foot counts. Controlled topic: `literature`; format: `choice`; provisional grades 5–11 by content, with no explicit source grade.
@@ -64,5 +66,6 @@ Controlled `facets` (grade, learning topic, format, language) and `src/catalog/f
 Assign one section by the main objective and retain suitable facets. Shared topics include `literary-devices`, `months-seasons`, `place-prepositions`, and `orthography`; `word-search` covers word search, including word snakes.
 
 Load games lazily with `import()` on opening. Home and section pages do not load game modules. Paths and hash navigation support a GitHub Pages subdirectory.
+
 
 

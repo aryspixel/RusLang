@@ -544,3 +544,9 @@ Created November 27, 2026 as a third original practice variant in the existing K
 
 Owner correction, November 27, 2026: revised item 31 of Kazakh-medium Russian ENT variant 2 with six different words, each showing dots at the missing sign. The answer key now selects three soft-sign words; the hard-sign words are distractors. Full spellings appear only in post-check feedback. No checks were requested or run.
 
+
+# Migration entry: «Бип учится играть! — Я умею»
+
+December 3, 2026: migrated `bip_ya_umeyu_igra_v3.html` into `primary` at the owner's request. Objective: use «Я умею / Я не умею» with actions, understand who can do what, and pair body parts with actions. The source does not name a grade; grades 1–4 are provisional. Russian interface with exact Russian/Kazakh vocabulary and examples; junior theme. Preserved six ability questions, 20 sentence prompts, eight mime cards, six body/action pairs, and eleven glossary pairs. Each scored check locks input, shows the correct answer, and requires explicit continuation; matching retains source-style immediate pair feedback and replay. The source remains unchanged. No factual corrections. Build and interface checks were not requested or run. Awaiting owner feedback before another migration.
+
+
