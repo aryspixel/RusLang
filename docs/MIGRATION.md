@@ -550,3 +550,8 @@ Owner correction, November 27, 2026: revised item 31 of Kazakh-medium Russian EN
 December 3, 2026: migrated `bip_ya_umeyu_igra_v3.html` into `primary` at the owner's request. Objective: use «Я умею / Я не умею» with actions, understand who can do what, and pair body parts with actions. The source does not name a grade; grades 1–4 are provisional. Russian interface with exact Russian/Kazakh vocabulary and examples; junior theme. Preserved six ability questions, 20 sentence prompts, eight mime cards, six body/action pairs, and eleven glossary pairs. Each scored check locks input, shows the correct answer, and requires explicit continuation; matching retains source-style immediate pair feedback and replay. The source remains unchanged. No factual corrections. Build and interface checks were not requested or run. Awaiting owner feedback before another migration.
 
 
+
+## Migration entry: «Синтаксис с Даной и Арманом»
+
+December 4, 2026: migrated `trenazher_sintaksis.html` into `middle-level`. Objective: identify main and secondary sentence parts and punctuation. The source names no grade; grades 5–6 are provisional. Russian interface with Kazakh reference notes. Preserved four blocks, all 25 choice questions, answers, explanations, and reference notes. Checks now lock each answer and show the correct response before explicit continuation; each block has separate progress, result, and replay. No factual corrections. The legacy source remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback.
+
