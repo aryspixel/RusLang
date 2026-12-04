@@ -1,5 +1,9 @@
 # Legacy HTML migration plan
 
+## Migration entry: «Причастие и деепричастие»
+
+December 4, 2026: migrated `trenazher_prichastie.html` into «Средний уровень» at the owner's request. Objective: distinguish participles from adverbial participles, find phrase boundaries, place commas, and identify grammatical errors. The source gives no grade; 7–8 is a provisional editorial recommendation. Russian interface, single-choice answers, exact-match scoring, and explanatory feedback. Preserved four levels, all 20 questions, options, answer keys, explanations, and both rule notes. Each level keeps its state when switching, with locked answers after a separate check, explicit continuation, result, and replay. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before the next legacy migration.
+
 ## Migration entry: «Найди пару! «Моё тело»»
 
 November 30, 2026: migrated `naidi_paru_chasti_tela_ali_saya.html` into «Начальный уровень». Objective: connect six body parts to their actions and assemble eight short sentences. The source gives no grade; grades 1–4 are provisional by content. The interface is Russian with preserved Kazakh vocabulary and sentence translations. Learners select a body part and action, then check the pair; sentence words are tapped in order. Evaluation is exact matching. Feedback shows the correct pair or sentence and requires explicit continuation; results and replay are available for each block. Source wording and all six pairs and eight sentences were retained. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
