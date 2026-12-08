@@ -559,3 +559,7 @@ December 3, 2026: migrated `bip_ya_umeyu_igra_v3.html` into `primary` at the own
 
 December 4, 2026: migrated `trenazher_sintaksis.html` into `middle-level`. Objective: identify main and secondary sentence parts and punctuation. The source names no grade; grades 5–6 are provisional. Russian interface with Kazakh reference notes. Preserved four blocks, all 25 choice questions, answers, explanations, and reference notes. Checks now lock each answer and show the correct response before explicit continuation; each block has separate progress, result, and replay. No factual corrections. The legacy source remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback.
 
+
+## Syntax course (8 December 2026)
+
+`syntax.html` is available as «Синтаксис: от простого к сложному» in the dedicated `syntax` section. The source specifies grades 9–11 and ЕНТ preparation. It has 14 modules and 280 tasks. The original learning, practice, exam, error review, scoring, explanations, replay, and browser progress code is retained in a local static asset, displayed by a lazy Vue module. This preserves the source course for owner feedback. No factual corrections were made. A later component migration should separate its data and presentation.

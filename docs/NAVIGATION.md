@@ -1,6 +1,6 @@
 # Catalog navigation
 
-Home shows these sections in order: **Развитие речи → Литературная мастерская → ЕНТ → Грамотность чтения → Тесты → Начальный уровень → Средний уровень**. Search and filters are not shown. Tapping a card opens that section; a separate link returns to all sections. Games return to their section; the RusLang logo returns home.
+Home shows these sections in order: **Развитие речи → Литературная мастерская → ЕНТ → Синтаксис → Грамотность чтения → Тесты → Начальный уровень → Средний уровень**. Search and filters are not shown. Tapping a card opens that section; a separate link returns to all sections. Games return to their section; the RusLang logo returns home.
 
 ## Sections and assignment
 
@@ -11,6 +11,7 @@ Every `src/games/registry.js` entry has exactly one `category`. Section definiti
 | Развитие речи | speech | Типы текста: осень; Типы речи и художественные средства; Снимок, который не сделали |
 | Литературная мастерская | literary-workshop | Литературная лестница |
 | ЕНТ | ent | Русский язык · ЕНТ для казахских школ; Русская литература · ЕНТ для казахских школ; Глаголы; Имя числительное; Местоимения; Гласные в корне слова; Рифма и рифмовка; Стихотворные размеры; Причастия и деепричастия; Литература: подготовка к ЕНТ; Средства выразительности; НЕ с разными частями речи; Н и НН в частях речи; Односоставные предложения; ССП, СПП и придаточные; Сложные предложения; Союз или союзное слово; Союзы и запятые: шесть тренировок; Как подчиняются придаточные; БСП: смысл подсказывает знак |
+| Синтаксис | syntax | Синтаксис: от простого к сложному |
 | Грамотность чтения | reading-literacy | Грамотность чтения · ЕНТ |
 | Тесты | tests | Русский язык · 45 вопросов; Русский язык · 40 вопросов; Русский язык · вариант 3 |
 | Начальный уровень | primary | Найди пару! «Моё тело»; Кто быстрее? — гонка знаний; Али и Сая в парке аттракционов; Тренажёр «В магазине»; Цветная мастерская; Испеки яблочный пирог!; Моя семья дома; Перепутанный дом Али; Обставь мою комнату; Моя комната; Круглый год: 12 месяцев; Собери неделю; Распорядок дня; Поймай число; Среда Али: покупки и рассказ |
@@ -66,6 +67,7 @@ Controlled `facets` (grade, learning topic, format, language) and `src/catalog/f
 Assign one section by the main objective and retain suitable facets. Shared topics include `literary-devices`, `months-seasons`, `place-prepositions`, and `orthography`; `word-search` covers word search, including word snakes.
 
 Load games lazily with `import()` on opening. Home and section pages do not load game modules. Paths and hash navigation support a GitHub Pages subdirectory.
+
 
 
 
