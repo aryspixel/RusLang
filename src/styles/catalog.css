@@ -7,6 +7,8 @@
 .category-card--speech { --category-background: var(--catalog-speech-bg); --category-border: var(--catalog-speech-border); --category-text: var(--catalog-speech-text); }
 .category-card--literary-workshop { --category-background: var(--catalog-literary-workshop-bg); --category-border: var(--catalog-literary-workshop-border); --category-text: var(--catalog-literary-workshop-text); }
 .category-card--ent { --category-background: var(--catalog-ent-bg); --category-border: var(--catalog-ent-border); --category-text: var(--catalog-ent-text); }
+.category-card--syntax { --category-background: var(--catalog-syntax-bg); --category-border: var(--catalog-syntax-border); --category-text: var(--catalog-syntax-text); }
+.category-card--reading-literacy { --category-background: var(--catalog-reading-literacy-bg); --category-border: var(--catalog-reading-literacy-border); --category-text: var(--catalog-reading-literacy-text); }
 .category-card--primary { --category-background: var(--catalog-primary-bg); --category-border: var(--catalog-primary-border); --category-text: var(--catalog-primary-text); }
 .category-card--middle-level { --category-background: var(--catalog-middle-level-bg); --category-border: var(--catalog-middle-level-border); --category-text: var(--catalog-middle-level-text); }
 .category-card--tests { --category-background: var(--catalog-tests-bg); --category-border: var(--catalog-tests-border); --category-text: var(--catalog-tests-text); }
