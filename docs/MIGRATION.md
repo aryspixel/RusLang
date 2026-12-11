@@ -1,5 +1,11 @@
 # Legacy HTML migration plan
 
+## Migration entry: «Виды связи в словосочетании»
+
+December 11, 2026: migrated `trenazher_slovosochetaniya.html` into «ЕНТ» at the owner's request. Objective: identify the head word and distinguish agreement, government, and adjacency, including possessive pronouns. The source names no grade; 8–11 is provisional. Russian interface and content; single-choice answers with exact-match scoring and explanatory feedback. Preserved all four sections, 40 tasks, answer options, keys, explanations, rule notes, skip, section results, replay, and error practice. Each section now preserves its state while switching; answers use separate checking, input locking, and explicit continuation. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
+
+
+
 ## New trainer: «Причастие: от действия к обороту»
 
 December 11, 2026: created a new four-block trainer at the owner's request. Objective: turn actions into agreeing participles, assemble participle–noun phrases, identify participial phrases with dependent words, and place commas around participial phrases. Sixteen original tasks use Russian interface and content, exact-match scoring, separate checks, explanation, locked answers, explicit continuation, result review, and replay. Each block preserves its state when switching. Recommended grades 7–8 are provisional; the request named no grade. Uses shared choice, word-card, and comma interactions. This is a new trainer, separate from the removed `prichastie_dana_arman_trenazher.html` migration. No legacy content was changed. Build and interface checks were not requested or run; awaiting owner feedback.
@@ -579,3 +585,4 @@ December 4, 2026: migrated `trenazher_sintaksis.html` into `middle-level`. Objec
 ## Migration entry: «Полные и неполные предложения»
 
 December 11, 2026: migrated `trenazher_predlozheniya.html` into `middle-level` at the owner's request. Objective: distinguish complete and incomplete sentences, restore omitted members, identify types of incomplete sentences, distinguish one-member sentences, and apply the dash rule. The source names no grade; grades 5–8 are provisional. Russian interface, five sections with four single-choice tasks each. Source wording, answers, explanations, reference note, error review, and replay are preserved. Section progress is retained when switching; checking now requires a separate action before locked feedback and explicit continuation. No factual corrections. The legacy source remains unchanged. Local build and interface checks were not requested or run. Awaiting owner feedback before another migration.
+
