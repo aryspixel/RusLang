@@ -575,3 +575,7 @@ December 4, 2026: migrated `trenazher_sintaksis.html` into `middle-level`. Objec
 ## Syntax course (8 December 2026)
 
 `syntax.html` is available as «Синтаксис: от простого к сложному» in the dedicated `syntax` section. The source specifies grades 9–11 and ЕНТ preparation. It has 14 modules and 280 tasks. The original learning, practice, exam, error review, scoring, explanations, replay, and browser progress code is retained in a local static asset, displayed by a lazy Vue module. This preserves the source course for owner feedback. No factual corrections were made. A later component migration should separate its data and presentation.
+
+## Migration entry: «Полные и неполные предложения»
+
+December 11, 2026: migrated `trenazher_predlozheniya.html` into `middle-level` at the owner's request. Objective: distinguish complete and incomplete sentences, restore omitted members, identify types of incomplete sentences, distinguish one-member sentences, and apply the dash rule. The source names no grade; grades 5–8 are provisional. Russian interface, five sections with four single-choice tasks each. Source wording, answers, explanations, reference note, error review, and replay are preserved. Section progress is retained when switching; checking now requires a separate action before locked feedback and explicit continuation. No factual corrections. The legacy source remains unchanged. Local build and interface checks were not requested or run. Awaiting owner feedback before another migration.
