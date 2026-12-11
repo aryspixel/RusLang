@@ -4,6 +4,8 @@
 
 December 11, 2026: migrated `prichastie_dana_arman_trenazher.html` into «Средний уровень» at the owner's request. Objective: recognize a participle as an action-based attribute, form agreement with a noun, identify participial phrases, and choose punctuation. The source does not specify a grade; 7–8 is provisional. Preserved eight parts, 17 multiple-choice questions, the two-word assembly, ungraded teacher-reviewed response, RU/KZ rule notes, explanations, and source illustrations. Choice answers now use separate checking, locked feedback, explicit continuation, result, and replay. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
 
+December 11, 2026: removed this trainer from the catalog and application at the owner's request. The legacy HTML remains available as a source.
+
 ## Migration entry: «Причастие и деепричастие»
 
 December 4, 2026: migrated `trenazher_prichastie.html` into «Средний уровень» at the owner's request. Objective: distinguish participles from adverbial participles, find phrase boundaries, place commas, and identify grammatical errors. The source gives no grade; 7–8 is a provisional editorial recommendation. Russian interface, single-choice answers, exact-match scoring, and explanatory feedback. Preserved four levels, all 20 questions, options, answer keys, explanations, and both rule notes. Each level keeps its state when switching, with locked answers after a separate check, explicit continuation, result, and replay. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before the next legacy migration.
