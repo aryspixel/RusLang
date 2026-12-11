@@ -12,6 +12,7 @@ export const filterGroups = [
     { id: 'nouns-verbs', label: 'Существительное и глагол' },
     { id: 'noun-cases', label: 'Падежи существительных' },
     { id: 'literature', label: 'Литература' },
+    { id: 'history', label: 'История Казахстана' },
     { id: 'orthography', label: 'Орфография' },
     { id: 'place-prepositions', label: 'Предлоги места' },
     { id: 'weekdays', label: 'Дни недели' },

@@ -1,5 +1,11 @@
 # Legacy HTML migration plan
 
+## Migration entry: «История Казахстана»
+
+- Source: `Тренажер_ЕНТ_История_Казахстана.html`; target: `src/games/kazakhstan-history-ent/`; status: migrated, awaiting owner feedback.
+- Objective: practice Kazakhstan history for ЕНТ-2027. The source names grade 11. Russian interface, single-choice answers, one point per correct answer, immediate explanation, explicit continuation, result and replay.
+- Preserved 47 topic questions, four contexts with five questions each, topic selection, shuffled answers, full-topic training, a 20-question trial (10 standalone and two contexts), and in-session error retry. The five-point trial message follows the source convention; these authored items are not the official NCT question bank. No factual corrections.
+
 ## Migration entry: «Виды связи в словосочетании»
 
 December 11, 2026: migrated `trenazher_slovosochetaniya.html` into «ЕНТ» at the owner's request. Objective: identify the head word and distinguish agreement, government, and adjacency, including possessive pronouns. The source names no grade; 8–11 is provisional. Russian interface and content; single-choice answers with exact-match scoring and explanatory feedback. Preserved all four sections, 40 tasks, answer options, keys, explanations, rule notes, skip, section results, replay, and error practice. Each section now preserves its state while switching; answers use separate checking, input locking, and explicit continuation. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
