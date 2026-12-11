@@ -1,5 +1,9 @@
 # Legacy HTML migration plan
 
+## New trainer: «Причастие: от действия к обороту»
+
+December 11, 2026: created a new four-block trainer at the owner's request. Objective: turn actions into agreeing participles, assemble participle–noun phrases, identify participial phrases with dependent words, and place commas around participial phrases. Sixteen original tasks use Russian interface and content, exact-match scoring, separate checks, explanation, locked answers, explicit continuation, result review, and replay. Each block preserves its state when switching. Recommended grades 7–8 are provisional; the request named no grade. Uses shared choice, word-card, and comma interactions. This is a new trainer, separate from the removed `prichastie_dana_arman_trenazher.html` migration. No legacy content was changed. Build and interface checks were not requested or run; awaiting owner feedback.
+
 ## Migration entry: «Причастие с Даной и Арманом»
 
 December 11, 2026: migrated `prichastie_dana_arman_trenazher.html` into «Средний уровень» at the owner's request. Objective: recognize a participle as an action-based attribute, form agreement with a noun, identify participial phrases, and choose punctuation. The source does not specify a grade; 7–8 is provisional. Preserved eight parts, 17 multiple-choice questions, the two-word assembly, ungraded teacher-reviewed response, RU/KZ rule notes, explanations, and source illustrations. Choice answers now use separate checking, locked feedback, explicit continuation, result, and replay. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another legacy migration.
