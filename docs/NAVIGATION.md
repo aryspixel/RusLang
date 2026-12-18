@@ -74,3 +74,5 @@ Load games lazily with `import()` on opening. Home and section pages do not load
 
 «Полные и неполные предложения» is placed in `middle-level` as requested by the owner. It covers complete and incomplete sentences in five four-question sections; grades 5–8 are provisional. Its controlled topic is `syntax`.
 
+
+The owner requested three error-focused trainers for Russian-medium ENT preparation on December 18, 2026: a literature analysis trainer and separate complete Russian language and Russian literature variants. All three belong in `ent` as explicitly requested, despite the usual `tests` placement for complete multi-topic variants.
