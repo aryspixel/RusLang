@@ -1,5 +1,7 @@
 # Catalog navigation
 
+«Дедушкины поручения» belongs directly to `primary`. Its nine blocks practice farm vocabulary, voices, tracks, instructions, prepositions, and story order. The source names no grade; grades 1–4 are provisional. Controlled topics are `routine`, `body-parts`, and `place-prepositions`; formats are `choice` and `sequence`.
+
 Home shows these sections in order: **Развитие речи → Литературная мастерская → ЕНТ → Синтаксис → Грамотность чтения → Тесты → Начальный уровень → Средний уровень**. Search and filters are not shown. Tapping a card opens that section; a separate link returns to all sections. Games return to their section; the RusLang logo returns home.
 
 ## Sections and assignment
@@ -76,3 +78,4 @@ Load games lazily with `import()` on opening. Home and section pages do not load
 
 
 The owner requested three error-focused trainers for Russian-medium ENT preparation on December 18, 2026: a literature analysis trainer and separate complete Russian language and Russian literature variants. All three belong in `ent` as explicitly requested, despite the usual `tests` placement for complete multi-topic variants.
+
