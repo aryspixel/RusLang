@@ -539,6 +539,8 @@ November 18, 2026: migrated `igra_ali_saya_park_attraktsionov.html` into `primar
 
 ## Migration entry: «Кто быстрее? — гонка знаний»
 
+December 21, 2026: restored the omitted source topic «Кто что ест» with all 11 original animal, food, distractor, and emoji combinations. It is selectable alongside the other five topics and uses the existing three-choice race and feedback flow. No source learning text or answers were corrected. No checks were requested or run under the owner's verification preference; awaiting feedback.
+
 November 27, 2026: the owner added the six recently learned body-part words (голова, руки, ноги, рот, нос, глаза) to the existing race. Added «Части тела» as a selectable fifth topic with 20 original single-choice questions, one for each possible point in a 20-point race without errors. New questions use only the six taught answer words and include a short explanation after answering. The existing four topics, modes, scoring, and legacy source remain unchanged. Recommended grades 1–4 remain provisional. No build, tests, browser checks, layout measurements, or screenshots were requested or run.
 
 November 18, 2026: the owner requested a longer race. Added a 20-point finish option and 12 new questions: four each for weekdays, colors, and riddles. Each topic now has at least 20 distinct questions, allowing a player who answers correctly to reach 20 without repeating a question; the full bank has 100 questions. The new material is editorial; the original 88 source questions and answers remain unchanged. No build or interface checks were run under the owner's verification preference.

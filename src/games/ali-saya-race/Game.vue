@@ -58,7 +58,7 @@ function next(index) {
 
 <template>
   <div class="race-game game-layout">
-    <header class="race-hero"><h1>🏁 Кто быстрее?</h1><p>🚙 Два игрока · простые вопросы · пять тем · гонка до финиша!</p></header>
+    <header class="race-hero"><h1>🏁 Кто быстрее?</h1><p>🚙 Два игрока · простые вопросы · шесть тем · гонка до финиша!</p></header>
     <section class="race-panel settings" aria-label="Настройки гонки">
       <div><strong>Выбери темы для гонки:</strong><div class="topics"><label v-for="(label, key) in topics" :key="key"><input v-model="selectedTopics" type="checkbox" :value="key"> {{ label }}</label></div><p>Можно включить одну тему или несколько. Ошибка не двигает машинку.</p></div>
       <div class="controls"><fieldset><legend>Режим игры:</legend><label><input v-model="chosenMode" type="radio" value="turn"> 🔁 По очереди</label><label><input v-model="chosenMode" type="radio" value="both"> ⚡ Одновременно</label></fieldset><label for="race-goal">Финиш:</label><select id="race-goal" v-model="chosenGoal"><option v-for="n in [5,8,10,15,20]" :key="n" :value="n">{{ n }} баллов</option></select><button class="primary" @click="start">{{ started ? '↻ Снова' : '▶ Начать гонку' }}</button></div>

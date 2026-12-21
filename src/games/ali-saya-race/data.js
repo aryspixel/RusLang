@@ -1,6 +1,19 @@
 export const days = ['понедельник','вторник','среда','четверг','пятница','суббота','воскресенье']
 export const numbers = ['один','два','три','четыре','пять','шесть','семь','восемь','девять','десять','одиннадцать','двенадцать','тринадцать','четырнадцать','пятнадцать','шестнадцать','семнадцать','восемнадцать','девятнадцать','двадцать']
 export const colors = [['красный','🔴'],['жёлтый','🟡'],['зелёный','🟢'],['синий','🔵'],['оранжевый','🟠'],['фиолетовый','🟣'],['белый','⚪'],['чёрный','⚫']]
+export const animalFood = [
+  ['кошка','рыбу',['траву','морковку'],'🐈'],
+  ['собака','мясо',['траву','мёд'],'🐕'],
+  ['лошадь','сено',['рыбу','мясо'],'🐎'],
+  ['корова','траву',['рыбу','мясо'],'🐄'],
+  ['рыба','червяков',['сено','бананы'],'🐟'],
+  ['обезьяна','бананы',['сено','червяков'],'🐒'],
+  ['заяц','морковку',['рыбу','мясо'],'🐰'],
+  ['белка','орехи',['рыбу','сено'],'🐿️'],
+  ['курица','зерно',['рыбу','бананы'],'🐔'],
+  ['овца','траву',['мясо','рыбу'],'🐑'],
+  ['пчела','нектар',['сено','мясо'],'🐝'],
+]
 export const riddles = [
   ['Зимой белый, летом серый. Кто это?','заяц',['волк','кот']],
   ['Кто говорит «мяу»?','кошка',['собака','корова']],
@@ -23,7 +36,7 @@ export const riddles = [
   ['Кто плавает в пруду и говорит «кря»?','утка',['кошка','лошадь']],
   ['Чем мы рисуем на бумаге?','карандаш',['ложкой','шарфом']],
 ]
-export const topics = { days:'📅 Дни недели', numbers:'🔢 Числа 1–20', colors:'🎨 Цвета', riddles:'🧩 Лёгкие загадки', body:'🧍 Части тела' }
+export const topics = { days:'📅 Дни недели', numbers:'🔢 Числа 1–20', colors:'🎨 Цвета', riddles:'🧩 Лёгкие загадки', food:'🐾 Кто что ест', body:'🧍 Части тела' }
 export function shuffle(items) {
   const result = [...items]
   for (let i = result.length - 1; i > 0; i--) {
@@ -62,6 +75,7 @@ export function makeBank() {
     ['Какого цвета спелый помидор?','красный',['синий','белый']],
   ]) bank.push({cat:'colors',visual:'🎨',text,answer,options:shuffle([answer,...wrong])})
   for (const [text, answer, wrong] of riddles) bank.push({cat:'riddles',visual:'❓',text,answer,options:shuffle([answer,...wrong])})
+  for (const [animal, answer, wrong, emoji] of animalFood) bank.push({cat:'food',visual:emoji,text:`Что ест ${animal}?`,answer,options:shuffle([answer,...wrong])})
   for (const [text, answer, explanation] of bodyPartQuestions) {
     const wrong = shuffle(bodyPartWords.filter(word => word !== answer)).slice(0, 2)
     bank.push({cat:'body',visual:'🧍',text,answer,explanation,options:shuffle([answer,...wrong])})
