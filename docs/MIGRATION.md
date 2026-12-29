@@ -1,4 +1,9 @@
 # Legacy HTML migration plan
+## Migration entry: «Глагол · интерактивный тренажёр»
+
+December 29, 2026: migrated `Тренажёр_Глагол.html` into a separate ЕНТ catalog card at the owner's request. Objective: practise verb meaning, morphology, forms, syntax, and spelling. The source does not name a grade; 9–11 is provisional. Russian interface and content; single-choice answers with exact-match scoring. Preserved all 20 sections, 400 questions, answer options and keys, explanations, rule notes, three modes, section progress, error review, replay, and error practice. Learning and practice show feedback after a separate check; exam reveals correction at the result. No factual corrections. The legacy HTML remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another migration.
+
+
 
 ## Migration entry: «История Казахстана»
 
@@ -616,4 +621,5 @@ Created three original Russian-language trainers at the owner's request after re
 # Migration entry: «Дедушкины поручения»
 
 December 18, 2026: migrated `dedushkiny_porucheniya_ferma_uluchshennyi_golos.html` into `primary` at the owner's request. Objective: learn farm animals, food, voices, tracks, homes, body parts, simple instructions and prepositions, then order a five-sentence story. The source gives no grade; grades 1–4 are provisional. The interface and content are Russian. Nine blocks contain 62 tasks. Source questions, choices, answers, explanations, voice lines, and story sentences are stored separately from the Vue presentation. Answering now uses a separate check, locked correction and explicit continuation. Browser Russian speech is optional; text remains available. The legacy source remains unchanged. The source's illustrated track shapes are represented by textual track descriptions. No factual corrections. Build, tests, browser checks, layout measurements, and screenshots were not requested or run. Awaiting owner feedback before another migration.
+
 
