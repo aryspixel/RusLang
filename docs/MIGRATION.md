@@ -624,3 +624,7 @@ December 18, 2026: migrated `dedushkiny_porucheniya_ferma_uluchshennyi_golos.htm
 
 
 
+
+## Migration entry: «Сложные и осложнённые предложения»
+
+December 30, 2026: added Тренажёр_Сложные_и_осложнённые_предложения.html to the ent catalog section at the owner's request. Objective: practise punctuation and classification in complex and complicated sentences. The source specifies grades 9–11. Russian interface, single-choice answers, immediate exact-match evaluation, rule hints, explanations, section results, error review, and replay. The original 9 sections and 90 tasks are preserved as a local static asset in a lazy Vue wrapper. No factual corrections were made. The legacy file remains unchanged. Build and interface checks were not requested or run. Awaiting owner feedback before another migration.
