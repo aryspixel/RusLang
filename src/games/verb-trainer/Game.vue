@@ -26,11 +26,11 @@ ensureSession()
 const session = computed(() => state.value.sessions[key.value])
 const questionIndex = computed(() => session.value.order[session.value.index])
 const question = computed(() => topic.value.questions[questionIndex.value])
-const answered = computed(() => Object.hasOwn(session.value.answers, questionIndex.value))
+const answered = computed(() => session.value.answers[questionIndex.value] !== undefined)
 const choice = computed(() => session.value.answers[questionIndex.value] ?? null)
 const checked = computed(() => answered.value)
 const correct = computed(() => session.value.order.filter(i => session.value.answers[i] === topic.value.questions[i].a).length)
-const answerCount = computed(() => session.value.order.filter(i => Object.hasOwn(session.value.answers, i)).length)
+const answerCount = computed(() => session.value.order.filter(i => session.value.answers[i] !== undefined).length)
 const errors = computed(() => session.value.order.filter(i => session.value.answers[i] !== topic.value.questions[i].a))
 const allAnswered = computed(() => answerCount.value === session.value.order.length)
 const resultPercent = computed(() => Math.round(correct.value / session.value.order.length * 100))
@@ -48,15 +48,15 @@ function choose(index) {
   session.value.answers[questionIndex.value] = index
 }
 function finish() {
-  if (answerCount.value < session.value.order.length) { go(session.value.order.findIndex(i => !Object.hasOwn(session.value.answers, i))); return }
+  if (answerCount.value < session.value.order.length) { go(session.value.order.findIndex(i => session.value.answers[i] === undefined)); return }
   session.value.finished = true
   if (!session.value.onlyErrors) state.value.best[topic.value.id] = Math.max(state.value.best[topic.value.id] || 0, correct.value)
 }
 function next() {
   if (!answered.value) return
   if (allAnswered.value) { if (state.value.mode !== 'exam') finish(); return }
-  let index = session.value.order.findIndex((i, n) => n > session.value.index && !Object.hasOwn(session.value.answers, i))
-  if (index < 0) index = session.value.order.findIndex(i => !Object.hasOwn(session.value.answers, i))
+  let index = session.value.order.findIndex((i, n) => n > session.value.index && session.value.answers[i] === undefined)
+  if (index < 0) index = session.value.order.findIndex(i => session.value.answers[i] === undefined)
   go(index)
 }
 function finishExam() { if (state.value.mode === 'exam' && allAnswered.value) finish() }
@@ -104,7 +104,7 @@ function restart(onlyErrors = false) {
         <div v-else-if="hint && state.mode === 'learn'" class="feedback" role="status"><strong>Подсказка</strong><p>{{ topic.rule }}</p></div>
         <div class="actions"><TouchButton variant="secondary" :disabled="session.index === 0" @click="go(session.index - 1)">Назад</TouchButton><TouchButton v-if="state.mode === 'learn' && !checked" variant="secondary" @click="hint = !hint">Подсказка</TouchButton><TouchButton variant="secondary" @click="restart()">Начать заново</TouchButton><TouchButton v-if="state.mode === 'exam' && allAnswered" @click="finishExam">Завершить тест</TouchButton><TouchButton v-else :disabled="!checked" @click="next">{{ allAnswered ? 'Результат' : 'Далее' }}</TouchButton></div>
         <p v-if="state.mode === 'exam' && allAnswered" class="ready-note" role="status">Все ответы даны. Нажмите «Завершить тест», чтобы увидеть результат.</p>
-        <div class="dots"><button v-for="(i, index) in session.order" :key="index" type="button" :class="{ current: index === session.index, right: Object.hasOwn(session.answers, i) && session.answers[i] === topic.questions[i].a, wrong: Object.hasOwn(session.answers, i) && session.answers[i] !== topic.questions[i].a }" :aria-label="`Задание ${index + 1}`" @click="go(index)">{{ index + 1 }}</button></div>
+        <div class="dots"><button v-for="(i, index) in session.order" :key="index" type="button" :class="{ current: index === session.index, right: session.answers[i] !== undefined && session.answers[i] === topic.questions[i].a, wrong: session.answers[i] !== undefined && session.answers[i] !== topic.questions[i].a }" :aria-label="`Задание ${index + 1}`" @click="go(index)">{{ index + 1 }}</button></div>
       </template>
     </SurfacePanel>
     </div>
